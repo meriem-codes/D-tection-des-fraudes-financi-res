@@ -1,0 +1,8 @@
+# Données (trop volumineuses pour GitHub)
+dataset/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/

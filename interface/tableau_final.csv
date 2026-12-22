@@ -1,0 +1,5 @@
+Modèle,Type,Alertes,Fraudes détectées,Fausses alertes,Precision,Recall,F1,PR-AUC
+Régression Logistique,Supervisé,3241,1076,2165,0.332,0.502,0.4,0.207
+Random Forest,Supervisé,1875,1653,222,0.882,0.771,0.822,0.873
+Isolation Forest,Non supervisé,2915,861,2054,0.295,0.401,0.34,0.174
+K-Means,Non supervisé,2895,778,2117,0.269,0.363,0.309,0.133
